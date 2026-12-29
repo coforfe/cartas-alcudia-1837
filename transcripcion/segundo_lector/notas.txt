@@ -1,0 +1,68 @@
+NOTAS DEL SEGUNDO LECTOR INDEPENDIENTE (2026-12-29)
+Leido solo en las fotos del visor de PARES, ampliadas en pantalla. No se ha visto la primera copia.
+Formato: renglon (R) y posicion (p) dentro del renglon, contadas desde 1; letra escrita; alternativa.
+La foto que da el visor tiene unos 650 px de ancho: n/u, o/v y r/v quedan a veces a 1-2 px de diferencia.
+
+GENERAL
+- «?» se usa solo donde el borde derecho corta la letra y no se puede leer. Solo ocurre en la imagen 30.
+- Criterio n/u: n si el segundo trazo es corto y queda mas bajo; u si los dos trazos son paralelos y de igual altura.
+- Criterio o/v: v si el hueco es ancho y tiene gancho de entrada a la izquierda; o si es estrecha.
+- Criterio r/v: r si el pie es puntiagudo y la rama sale de media asta; v si el fondo es redondo.
+- Criterio c/e: e si se ve lazo, aunque este relleno de tinta; c si solo hay un punto grueso arriba.
+
+IMAGEN 12 (18 renglones)
+R7 p13 b (t, f). R11 p16 k (h); la r final toca el margen. R12 p5 v (o). R13 p6, 9, 11, 16 c (e).
+R14 p14 a (u). R17 p16 o, p17 o, p18 v (cada una o/v).
+
+IMAGEN 13 (2 renglones)
+R1 p7 c (e); p16 n (u).
+
+IMAGEN 21 (17 renglones)
+R3 p10 e, lazo relleno (c). R4 p7 l, bajo el rasgo de la d (t, i); p14 u (n). R6 p2 c (e). R7 p8 c (e).
+R15 p4 e (c). R16 p8 r (v); p15 u (n).
+
+IMAGEN 30 (17 renglones) - el borde derecho corta los finales de renglon
+R1 p15 e, cortada: solo se ve la parte baja izquierda (c).
+R2 p15 ?: detras de la g solo se ve un asta larga que baja en diagonal (p, f, q). p2 c (e). p9 e (c).
+R3 p6 y p10 c (e). La g final toca el margen; no se ve si sigue algo.
+R4 p16 ?: queda un resto minimo de otra letra detras de la b.
+R5 p16 ?: letra cortada detras de la t; el trazo visible recuerda a una h.
+R6 p15 u, cortada (n).
+R7 p8 r (v). p14 ?: resto minimo de otra letra detras de la a.
+R8 p6 y p7 o (v).
+R9 p15 d, cortada: se ve el cuerpo y el arranque del rasgo de arriba (a, o).
+R10 x final toca el margen.
+R11 p15 m, cortada (n).
+R12 p15 ?: solo la curva izquierda de una letra redonda (a, c, o).
+R13 p11 u (n). La f final toca el margen.
+R14 p4 u (n). La h final toca el margen.
+R15 p2 e, lazo pequeno (c). La f final toca el margen.
+R16 p7 c (e); p12 e (c).
+R17 p11 v (r); p13 r (v), muy dudosa.
+
+IMAGEN 36 (18 renglones) - no se pierde texto en el margen
+R2 p12 e (c). R3 p14 l, cruzada por el rasgo de la d (t).
+R4 p9 a, corregida sobre otra letra raspada que tenia asta hacia abajo, quiza q (u).
+R6 p7 c (e). R10 p8 n (u). R13 p3 k (h); p6 e, lazo relleno (c).
+R14 p16 p, emborronada por una correccion. R16 p8 c (e).
+R18 p6-7 l n, unidas (podria ser h y un trazo suelto); p10 q (y); p13 o (v). El renglon acaba en punto.
+Debajo del R18 hay trazos palidos invertidos: parecen tinta pasada de otra cara. No se copian.
+
+IMAGEN 47 (7 primeros renglones)
+R1 p3 n (u); p5 u (n). R2 p16 e (c). R3 p22 e (c). R4 p18 c (e). R5 p2 o (v). R7 p1 u (n).
+
+IMAGEN 49 (18 renglones) - no se pierde texto seguro en el margen
+R1 p3 c (e). R2 p9 n (u); el renglon acaba en punto. R3 p12 c (e); p13 o (v).
+R5 p15 o (v). R7 p9 r (v); la u final (p17) queda junto al borde.
+R9 detras de la t final hay una mancha oscura en el borde: parece una rotura del papel, no una letra.
+R11 p6 b (f, t); p8 v (r); p14 c (e). R14 p11 y p12 o (v).
+R16 p3 u (n); p6 y p7 o (v); p19 o (v). R17 p4 e, rellena (c); p6, 7, 10, 11 o (v).
+R18 p17 n (u).
+El «49» de abajo es la numeracion moderna a lapiz. No se copia.
+
+IMAGEN 60 (18 renglones)
+R4 p3 r, emborronada. R5 p1 v, emborronada (r). R7 p13, 14, 15 o (v), con mancha del papel.
+R8 p2 n (u); p4 e (c); p5 e (c), con un punto palido encima que parece mancha; p6 o (v); p13 k (h); p15 c, pequena (i).
+R9 p1 f, bajo el rasgo de la d y en el doblez (l, t); p6 u (n). R11 p7 o (v); p18 u (n). R12 p18 u (n).
+R13 p2 o y p3 v (cada una o/v).
+R18 son solo cuatro letras; sigue castellano corriente («y me prometo»).

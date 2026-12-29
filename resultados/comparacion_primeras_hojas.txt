@@ -1,0 +1,14 @@
+12 r14 brbkfsfogfrpbamgdu      aracter geeroso y sus        10:salto a 9
+12 r17 ntipsardpbrytdqoova     alabra que me propongo       3:i->c(a); 18:v->o(g)
+21 r3  umzohlmroeascpieobpi    tengo dado parte al gobi     10:e->c(p)
+21 r4  proxomldzogpsuiolxb     erno de su magestad des      1:p->q(e); 12:p->q(e)
+21 r5  jefdftlaxdaxoadfbajxa   ues de la reunion de sober   empieza en 10, no en 9
+21 r14 voyatxdlxvqhcbrsmeyh    do las ordenes correspo      1:v->r(d)
+47 r3  datjbxoduredpllxcesspef cribio con fecha de tres de e 9:u->n(n)
+47 r4  bfmlmtolyacieqgnbcdb    ste se hallaba syn fondo     14:q->g(y)
+60 r1  sipp                    supo                         2:i->h(u)
+60 r2  vtmglbfuqemilajdqhd     niendo que el marques d      12:i->u(m)
+60 r5  vxpssimjbtxgmassgae     do de su mision en esta d    6:i->h(u)
+60 r6  mxxuqribsrdpbxpmc       e lo medios que se han       4:salto a 7
+60 r9  fdftpuimeodbvminik      s del emperador la car       13:v->r(r)
+letras 1051; distintas 12; de más o de menos 0

@@ -1,0 +1,8 @@
+carta 728: 78 palabras; texto y renglones iguales, letra por letra (362)
+carta 746: 750 palabras; texto y renglones iguales, letra por letra (3533)
+carta 747: 171 palabras; texto y renglones iguales, letra por letra (820)
+carta 750: 110 palabras; texto y renglones iguales, letra por letra (512)
+carta 751: 747 palabras; texto y renglones iguales, letra por letra (3360)
+carta 752: 66 palabras; texto y renglones iguales, letra por letra (297)
+palabras: exactas, exactas con el error de la fila «m», con alguna letra distinta o que falta: {'728': [75, 0, 3], '746': [694, 19, 37], '747': [152, 6, 13], '750': [99, 5, 6], '751': [675, 25, 47], '752': [61, 2, 3]}
+letras 8165; distintas de la pedida 147 (98.2% iguales); de más o de menos 22; correcciones 134; «u» con «m»: 59 «i» de 59; palabras 1922 + 90 del triplicado

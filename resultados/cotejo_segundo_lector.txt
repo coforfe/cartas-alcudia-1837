@@ -1,0 +1,44 @@
+# Segundo lector (copia a ciegas, 2026-12-29) frente a otras copias de los mismos renglones
+
+== control: imágenes 30, 36 y 49, contra nuestra primera copia
+imagen 30: iguales 238 de 250 (95.2%)
+imagen 36: iguales 269 de 275 (97.8%)
+imagen 49: iguales 299 de 304 (98.4%)
+en total: iguales 806 de 829 (97.2%); parejas: c/e 7, n/u 3, o/v 2, g/q 1, ?/f 1, -/? 1, ?/c 1, d/n 1, ?/a 1, a/u 1
+
+== imágenes 12, 13, 21, 47 (renglones 1-7) y 60, contra la copia de Viktor Kvant (Cyphersolver, alcudia1837/transcription.txt, consultada el 2026-12-29)
+  12 r14 brbkfsfogfrpbamgdu brbkfsfogfvpbamgdu 11:r/v
+  12 r17 ntipsardpbrytdqoova ntcpsardpbrytdqoooa 3:i/c 18:v/o
+  12 r18 sbtqhvcdmexjxxhbr sbtqhvedmexjpxhbr 7:c/e 13:x/p
+imagen 12: iguales 326 de 331 (98.5%)
+imagen 13: iguales 31 de 31 (100.0%)
+  21 r3 umzohlmroeascpieobpi umzohlmrocascpieobpi 10:e/c
+  21 r4 proxomldzogpsuiolxb qroxomldzogqsuiolxb 1:p/q 12:p/q
+  21 r14 voyatxdlxvqhcbrsmeyh royatxdlxvqhcbrsmeyh 1:v/r
+imagen 21: iguales 301 de 305 (98.7%)
+  47 r3 datjbxoduredpllxcesspef datjbxodnredpllxcesspef 9:u/n
+  47 r4 bfmlmtolyacieqgnbcdb bfmlmtolyacieggnbcdb 14:q/g
+  47 r7 uuaimrfixgfxcsduadx uuaimrfixgfxcduadx 14:s/-
+imagen 47: iguales 123 de 126 (97.6%)
+  60 r2 vtmglbfuqemilajdqhd vtmglbfuqemulajdqhd 12:i/u
+  60 r3 qmpvpbmmexopasibik qmpvpbumexopasibik 7:m/u
+  60 r8 onqeeoaesmzykxcxa onqeeoaesmzykpcxa 14:x/p
+  60 r9 fdftpuimeodbvminik dfstpuimeodbrminik 1:f/- 4:-/s 14:v/r
+  60 r11 hmecslojaysfplexaut hmecstojaysfplexaut 6:l/t
+  60 r13 aovacasimmktucybm aovacasiminktucybm 10:-/i 11:m/n
+  60 r14 fttubcbopbnfapvuxad fttubcvopbnfapvuxad 7:b/v
+imagen 60: iguales 289 de 299 (96.7%)
+en total: iguales 1070 de 1092 (98.0%); parejas: r/v 3, c/e 2, p/x 2, p/q 2, -/s 2, c/i 1, o/v 1, n/u 1, g/q 1, i/u 1
+
+== las 64 letras que Kvant cambió al volver a mirar
+  imagen 12 L17 letra 3: Kvant i → c; el segundo lector, i  (palabra)
+  imagen 12 L17 letra 18: Kvant v → o; el segundo lector, v  (propongo)
+  imagen 21 L04 letra 1: Kvant p → q; el segundo lector, p  (Gobierno)
+  imagen 21 L04 letra 12: Kvant p → q; el segundo lector, p  (Magestad)
+  imagen 21 L14 letra 1: Kvant v → r; el segundo lector, v  (comunicado)
+  imagen 47 L03 letra 9: Kvant u → n; el segundo lector, u  (con)
+  imagen 60 L02 letra 12: Kvant i → u; el segundo lector, i  (Marqués)
+  imagen 60 L09 letra 13: Kvant v → r; el segundo lector, v  (Emperador)
+letras cambiadas por Kvant: 64 {'la nueva': 56, 'la antigua': 8}
+palabras que pasan a leerse exactas: 49; el segundo lector confirma todas sus letras cambiadas en 41
+palabras exactas de Kvant: 218; copiadas igual, letra por letra, por el segundo lector: 208

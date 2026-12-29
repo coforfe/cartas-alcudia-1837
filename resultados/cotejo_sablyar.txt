@@ -1,0 +1,27 @@
+# Cotejo con la copia de la cifra publicada por Thomas J. Sablyar (fleetfoundation.com, consultada el 2026-12-29; no se guarda aquí).
+
+== carta 728(triplicado)
+copia primera nuestra frente a la suya: iguales 305 de 350 (87.1%)
+copia revisada: pares 343, iguales 309 (90.1%); donde difieren, la nuestra da la letra pedida 33, la suya 0; iguales las dos y distintas de la pedida 7; de más o de menos 9
+confusiones más frecuentes: g/q 12, s/x 3, m/n 3, o/v 2, p/x 2, b/t 1, n/u 1, j/y 1, a/s 1, u/v 1, o/x 1, d/h 1
+
+== carta 746
+copia primera nuestra frente a la suya: iguales 2708 de 3225 (84.0%)
+copia revisada: pares 3164, iguales 2691 (85.1%); donde difieren, la nuestra da la letra pedida 459, la suya 5; iguales las dos y distintas de la pedida 39; de más o de menos 77
+confusiones más frecuentes: g/q 125, c/e 82, n/u 59, m/n 37, h/k 18, m/u 17, r/v 14, o/v 14, q/y 8, d/o 6, h/l 5, s/x 4
+
+== carta 747
+copia primera nuestra frente a la suya: iguales 730 de 821 (88.9%)
+copia revisada: pares 819, iguales 726 (88.6%); donde difieren, la nuestra da la letra pedida 90, la suya 1; iguales las dos y distintas de la pedida 16; de más o de menos 10
+confusiones más frecuentes: g/q 33, c/e 14, h/k 12, n/u 8, m/n 6, r/v 4, p/s 2, o/v 2, f/s 2, s/v 1, i/m 1, i/j 1
+
+== carta 750
+imagen 47: renglones suyos 18, nuestros 13
+copia primera nuestra frente a la suya: iguales 355 de 424 (83.7%)
+copia revisada: pares 420, iguales 354 (84.3%); donde difieren, la nuestra da la letra pedida 65, la suya 0; iguales las dos y distintas de la pedida 8; de más o de menos 4
+confusiones más frecuentes: g/q 20, n/u 12, m/n 8, c/e 8, a/u 3, h/k 3, a/c 3, o/s 2, o/v 2, i/j 1, a/o 1, r/v 1
+
+== carta 751
+copia primera nuestra frente a la suya: iguales 2866 de 3346 (85.7%)
+copia revisada: pares 3274, iguales 2862 (87.4%); donde difieren, la nuestra da la letra pedida 403, la suya 1; iguales las dos y distintas de la pedida 51; de más o de menos 92
+confusiones más frecuentes: g/q 70, c/e 62, m/n 44, h/k 25, n/u 22, r/v 17, m/u 15, o/v 12, i/s 11, p/x 10, b/t 10, l/t 9
