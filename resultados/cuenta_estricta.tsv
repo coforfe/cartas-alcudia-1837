@@ -1,0 +1,9 @@
+carta	palabras	la_clave_la_da_entera	con_una_letra_corregida	con_letra_distinta_o_que_falta
+728	78	75	0	3
+746	750	662	51	37
+747	171	150	8	13
+750	110	95	9	6
+751	747	664	36	47
+752	66	63	0	3
+total	1922	1709	104	109
+# con las correcciones aceptadas: 1813 de 1922 (94.3 %); con esas palabras como huecos: 1709 de 1922 (88.9 %)

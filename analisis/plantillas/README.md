@@ -22,7 +22,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 ### What we know
 
-- **They can be read in full:** letters 728, 746, 747, 750, 751 and 752, and the triplicate of 728: %%PALABRAS%% words in cipher.
+- **They can be read in full:** letters 728, 746, 747, 750, 751 and 752, and the triplicate of 728: %%PALABRAS%% words in cipher. "In full" means that no passage is left unread. **The strict count is 1,813 of 1,922 words (94.3%):** those that the key gives letter by letter. The other 109 have a wrong or missing letter. If the 104 words in which we corrected a letter on going back to the photograph are not counted either, it is 1,709 (88.9%) ([count by letter](resultados/cuenta_estricta.tsv), in Spanish). Brice Dudout asked for this count.
 - **Metternich played both sides.** To Alcudia he speaks of orders already given to recognise Don Carlos. He tells the French ambassador that entering Madrid is not enough.
 - **Russia would not move without Austria,** according to Alcudia. The tsar had not received the Marquis of Villafranca, nor did he answer Don Carlos's autograph letters.
 - **Louis Philippe feared for his throne.** Letter 751 sums up a long conversation of his: if Don Carlos wins, he falls.

@@ -22,7 +22,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 ### Lo que sabemos
 
-- **Se leen enteras** las cartas 728, 746, 747, 750, 751 y 752, y el triplicado de la 728: %%PALABRAS%% palabras en cifra.
+- **Se leen enteras** las cartas 728, 746, 747, 750, 751 y 752, y el triplicado de la 728: %%PALABRAS%% palabras en cifra. «Enteras» quiere decir que no queda ningún trozo sin leer. **En la cuenta estricta son 1.813 de 1.922 palabras (94,3 %):** las que la clave da letra por letra. Las otras 109 tienen alguna letra equivocada o que falta. Si tampoco se cuentan las 104 palabras en que corregimos una letra al volver a la foto, son 1.709 (88,9 %) ([cuenta por cartas](resultados/cuenta_estricta.tsv)). La cuenta la pidió Brice Dudout.
 - **Metternich jugaba con dos barajas.** A Alcudia le habla de órdenes ya dadas para reconocer a don Carlos. Al embajador de Francia le dice que no basta con que entre en Madrid.
 - **Rusia no se movía sin Austria,** según Alcudia. El zar no había recibido al marqués de Villafranca ni contestaba a las cartas autógrafas de don Carlos.
 - **Luis Felipe temía por su trono.** La carta 751 resume una larga conversación suya: si don Carlos gana, él cae.
